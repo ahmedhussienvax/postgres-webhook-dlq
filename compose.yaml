@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: webhook_dlq
+      POSTGRES_USER: webhook_dlq
+      POSTGRES_PASSWORD: local_only_password
+    ports:
+      - "5433:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U webhook_dlq -d webhook_dlq"]
+      interval: 2s
+      timeout: 3s
+      retries: 15
