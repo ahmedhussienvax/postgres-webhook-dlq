@@ -1,4 +1,4 @@
-# webhook-dlq-pattern
+# postgres-webhook-dlq
 
 A small PostgreSQL-backed dead-letter pattern for webhook ingestion, retry, and inspection.
 

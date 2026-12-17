@@ -1,4 +1,4 @@
--- webhook-dlq-pattern schema
+-- postgres-webhook-dlq schema
 -- PostgreSQL 12+
 
 CREATE TYPE webhook_status AS ENUM ('pending', 'processing', 'done', 'dead');

@@ -1,5 +1,5 @@
 {
-  "name": "webhook-dlq-pattern",
+  "name": "postgres-webhook-dlq",
   "version": "1.0.0",
   "private": true,
   "type": "module",
